@@ -1,0 +1,6 @@
+{
+  "name": "Mầm Tarot",
+  "description": "Không gian chiêm nghiệm tĩnh lặng cùng Tarot: đặt ý định, xáo và rút bài trực quan, giải nghĩa sâu sắc và lưu giữ nhật ký trải bài.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

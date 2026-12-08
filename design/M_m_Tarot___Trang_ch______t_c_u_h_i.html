@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mầm Tarot — Lắng nghe thông điệp từ vũ trụ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68f4c240d5f7914a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-void': '#090712',
+        'on-obsidian-void': '#FBF0D8',
+        'celestial-glass': '#141026',
+        'on-celestial-glass': '#E6E0F1',
+        'indigo-card': '#16112E',
+        'on-indigo-card': '#E6E0F1',
+        'gold-accent': '#D4AF37',
+        'on-gold-accent': '#241A00',
+        'nebula-purple': '#6D28D9',
+        'on-nebula-purple': '#F7EDFF',
+        'cream-text': '#FBF0D8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#D3BBFF',
+        'on-secondary': '#3F008D',
+        'secondary-container': '#5D03CA',
+        'on-secondary-container': '#C7AAFF',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090712',
+        'on-background': '#E6E0F1',
+        'surface': '#141026',
+        'surface-container-lowest': '#0F0D18',
+        'surface-container-low': '#1C1A26',
+        'surface-container': '#211E2A',
+        'surface-container-high': '#2B2835',
+        'surface-container-highest': '#363340',
+        'on-surface': '#E6E0F1',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'shadow': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Cinzel"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-obsidian-void text-on-obsidian-void font-body antialiased selection:bg-gold-accent/30 selection:text-cream-text">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-obsidian-void">
+    <!-- Subtle Atmospheric Nebula Glow -->
+    <div aria-hidden="true" class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[760px] h-[420px] rounded-full bg-nebula-purple/20 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute bottom-0 right-1/4 w-[480px] h-[320px] rounded-full bg-gold-accent/10 blur-3xl"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="relative z-20 border-b border-gold-accent/15 bg-obsidian-void/80 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
+          <span class="flex items-center justify-center w-9 h-9 rounded-full bg-celestial-glass border border-gold-accent/40 text-primary">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dark_mode</span>
+          </span>
+          <span class="font-headline text-title-lg text-cream-text tracking-wide" data-design-text-token="title-lg">Mầm Tarot</span>
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="flex items-center gap-gutter-xl">
+          <ul class="hidden md:flex items-center gap-gutter-xl">
+            <li>
+              <a href="#" aria-current="page" class="font-label text-label-lg text-primary border-b border-gold-accent pb-1" data-design-text-token="label-lg">Rút bài</a>
+            </li>
+            <li>
+              <a href="../card-library/CardLibrary.html" class="font-label text-label-lg text-on-surface-variant hover:text-cream-text transition-colors duration-state-change" data-design-text-token="label-lg">Thư viện 78 lá</a>
+            </li>
+            <li>
+              <a href="../reading-result/ReadingResult.html" class="font-label text-label-lg text-on-surface-variant hover:text-cream-text transition-colors duration-state-change" data-design-text-token="label-lg">Nhật ký</a>
+            </li>
+          </ul>
+
+          <button data-component-id="button-history" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/35 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">history</span>
+            <span data-design-text-token="label-md">Lịch sử</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 flex-1 max-w-5xl w-full mx-auto px-page-margin py-section flex flex-col items-center gap-gutter-xl">
+      <!-- Hero Section -->
+      <section class="text-center max-w-2xl flex flex-col items-center gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-celestial-glass border border-gold-accent/30 text-primary">
+          <span class="material-symbols-outlined text-label-md" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Không gian chiêm nghiệm tĩnh lặng</span>
+        </div>
+        <h1 class="font-display text-display-lg text-cream-text text-balance" data-design-text-token="display-lg">
+          Lắng nghe thông điệp từ vũ trụ
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl" data-design-text-token="body-lg">
+          Hít thở sâu, giữ tâm trí an yên và gửi gắm điều bạn đang băn khoăn để những lá bài phản chiếu góc nhìn sâu sắc nhất.
+        </p>
+      </section>
+
+      <!-- Interactive Intention Card -->
+      <section aria-label="Thiết lập ý định trải bài" class="w-full rounded-xl bg-celestial-glass/90 backdrop-blur-md border border-gold-accent/35 p-gutter-xl shadow-2xl flex flex-col gap-gutter-xl">
+        <!-- Topic Selector Pills -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Chủ đề bạn muốn soi chiếu</span>
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Chọn chủ đề">
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              <span data-design-text-token="label-md">Tình cảm</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">work</span>
+              <span data-design-text-token="label-md">Học tập &amp; Sự nghiệp</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">self_improvement</span>
+              <span data-design-text-token="label-md">Phát triển bản thân</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">wb_twilight</span>
+              <span data-design-text-token="label-md">Thông điệp ngày mới</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Intention Input Field + Quick Suggestion Chips -->
+        <div class="flex flex-col gap-gutter-md">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Câu hỏi hoặc ý định của bạn</span>
+            <input id="intention-input" type="text" placeholder="Nhập điều bạn đang trăn trở..." class="w-full rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/70 px-gutter-md py-3.5 text-on-surface placeholder:text-outline font-body text-body-lg focus:border-gold-accent focus:ring-1 focus:ring-gold-accent focus:outline-none transition-colors duration-state-change">
+          </label>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-outline" data-design-text-token="label-md">Gợi ý nhanh:</span>
+            <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" class="suggestion-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/60 hover:text-primary">
+              <span data-design-text-token="label-md">Mối quan hệ này đang đi về đâu?</span>
+            </button>
+            <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" class="suggestion-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/60 hover:text-primary">
+              <span data-design-text-token="label-md">Mình cần thay đổi điều gì để gắn kết hơn?</span>
+            </button>
+            <button data-component-id="chip-suggestion" data-component-type="chip" data-component-variant="suggestion" type="button" class="suggestion-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/60 hover:text-primary">
+              <span data-design-text-token="label-md">Năng lượng tình cảm sắp tới của mình?</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Spread Selection Cards (3 Columns) -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Chọn kiểu trải bài</span>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Spread 1 -->
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="spread-card h-full rounded-md bg-surface-container-low border border-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-sm cursor-pointer transition-all duration-card-hover ease-card-hover hover:border-gold-accent/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">playing_cards</span>
+                  <span class="font-label text-label-sm text-outline" data-design-text-token="label-sm">1 phút</span>
+                </div>
+                <h2 class="font-title text-title-md text-cream-text" data-design-text-token="title-md">1 Lá - Thông điệp nhanh</h2>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Tập trung vào một lời khuyên súc tích cho câu hỏi ngay lúc này.
+                </p>
+              </div>
+            </div>
+
+            <!-- Spread 2 (Selected) -->
+            <div role="button" tabindex="0" aria-pressed="true" data-component-id="card-interactive-selected" data-component-type="card" data-component-variant="interactive" class="spread-card h-full rounded-md bg-indigo-card border border-gold-accent p-gutter-lg flex flex-col justify-between gap-gutter-sm cursor-pointer shadow-lg transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">view_carousel</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-gold-accent/20 text-primary font-label text-label-sm" data-design-text-token="label-sm">Đang chọn</span>
+                </div>
+                <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">3 Lá - Quá khứ • Hiện tại • Tương lai</h2>
+                <p class="font-body text-body-md text-on-indigo-card" data-design-text-token="body-md">
+                  Nhìn lại cội nguồn, thực tại và hướng chuyển biến tự nhiên phía trước.
+                </p>
+              </div>
+            </div>
+
+            <!-- Spread 3 -->
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="spread-card h-full rounded-md bg-surface-container-low border border-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-sm cursor-pointer transition-all duration-card-hover ease-card-hover hover:border-gold-accent/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">explore</span>
+                  <span class="font-label text-label-sm text-outline" data-design-text-token="label-sm">3 phút</span>
+                </div>
+                <h2 class="font-title text-title-md text-cream-text" data-design-text-token="title-md">3 Lá - Tình huống • Trở ngại • Lời khuyên</h2>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Gỡ rối nút thắt hiện tại và tìm ra bước đi hài hòa nhất cho bạn.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Controls: Reversed Toggle + Primary CTA -->
+        <div class="pt-gutter-md border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-gutter-lg">
+          <label data-component-id="toggle-label" data-component-type="toggle" data-component-variant="with-label" class="inline-flex items-center gap-gutter-md cursor-pointer">
+            <button id="reversed-toggle" type="button" role="switch" aria-checked="true" class="relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-gold-accent transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="inline-block h-4 w-4 translate-x-6 rounded-full bg-on-gold-accent transition-transform duration-state-change"></span>
+            </button>
+            <span class="font-body text-body-md text-cream-text" data-design-text-token="body-md">Cho phép lá bài ngược (Reversed)</span>
+          </label>
+
+          <a href="../shuffling-selection/ShufflingSelection.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg shadow-xl transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_fix_high</span>
+            <span data-design-text-token="label-lg">Bắt đầu trải bài</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.querySelectorAll('.suggestion-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const input = document.getElementById('intention-input');
+        if (input) input.value = chip.textContent.trim();
+      });
+    });
+
+    const toggle = document.getElementById('reversed-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const isOn = toggle.getAttribute('aria-checked') === 'true';
+        toggle.setAttribute('aria-checked', String(!isOn));
+        toggle.classList.toggle('bg-gold-accent', !isOn);
+        toggle.classList.toggle('bg-surface-container-highest', isOn);
+        const thumb = toggle.querySelector('span');
+        if (thumb) {
+          thumb.classList.toggle('translate-x-6', !isOn);
+          thumb.classList.toggle('translate-x-1', isOn);
+          thumb.classList.toggle('bg-on-gold-accent', !isOn);
+          thumb.classList.toggle('bg-on-surface-variant', isOn);
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

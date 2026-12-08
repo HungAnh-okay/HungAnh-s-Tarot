@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mầm Tarot — Thư viện 78 Lá Bài Tarot</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68f4c240d5f7914a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-void': '#090712',
+        'on-obsidian-void': '#FBF0D8',
+        'celestial-glass': '#141026',
+        'on-celestial-glass': '#E6E0F1',
+        'indigo-card': '#16112E',
+        'on-indigo-card': '#E6E0F1',
+        'gold-accent': '#D4AF37',
+        'on-gold-accent': '#241A00',
+        'nebula-purple': '#6D28D9',
+        'on-nebula-purple': '#F7EDFF',
+        'cream-text': '#FBF0D8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#D3BBFF',
+        'on-secondary': '#3F008D',
+        'secondary-container': '#5D03CA',
+        'on-secondary-container': '#C7AAFF',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090712',
+        'on-background': '#E6E0F1',
+        'surface': '#141026',
+        'surface-container-lowest': '#0F0D18',
+        'surface-container-low': '#1C1A26',
+        'surface-container': '#211E2A',
+        'surface-container-high': '#2B2835',
+        'surface-container-highest': '#363340',
+        'on-surface': '#E6E0F1',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'shadow': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Cinzel"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-obsidian-void text-on-obsidian-void font-body antialiased selection:bg-gold-accent/30 selection:text-cream-text">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-obsidian-void">
+    <div aria-hidden="true" class="pointer-events-none absolute top-0 right-1/4 w-[640px] h-[340px] rounded-full bg-nebula-purple/15 blur-3xl"></div>
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="relative z-20 border-b border-gold-accent/15 bg-obsidian-void/80 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../landing-intention/LandingIntention.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
+          <span class="flex items-center justify-center w-9 h-9 rounded-full bg-celestial-glass border border-gold-accent/40 text-primary">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dark_mode</span>
+          </span>
+          <span class="font-headline text-title-lg text-cream-text tracking-wide" data-design-text-token="title-lg">Mầm Tarot</span>
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="flex items-center gap-gutter-xl">
+          <ul class="hidden md:flex items-center gap-gutter-xl">
+            <li>
+              <a href="../landing-intention/LandingIntention.html" class="font-label text-label-lg text-on-surface-variant hover:text-cream-text transition-colors duration-state-change" data-design-text-token="label-lg">Rút bài</a>
+            </li>
+            <li>
+              <a href="#" aria-current="page" class="font-label text-label-lg text-primary border-b border-gold-accent pb-1" data-design-text-token="label-lg">Thư viện 78 lá</a>
+            </li>
+            <li>
+              <a href="../reading-result/ReadingResult.html" class="font-label text-label-lg text-on-surface-variant hover:text-cream-text transition-colors duration-state-change" data-design-text-token="label-lg">Nhật ký</a>
+            </li>
+          </ul>
+
+          <button data-component-id="button-history" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/35 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">history</span>
+            <span data-design-text-token="label-md">Lịch sử</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Library Content -->
+    <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Header & Filter Bar -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-cream-text" data-design-text-token="headline-lg">
+              Thư viện 78 Lá Bài Tarot
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Tra cứu biểu tượng, nguyên tố và thông điệp xuôi — ngược của từng lá bài.
+            </p>
+          </div>
+
+          <!-- Search Input Bar -->
+          <div class="w-full md:w-80">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="block">
+              <span class="sr-only">Tìm kiếm lá bài</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-4 text-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+                <input id="library-search" type="search" placeholder="Tìm tên lá bài hoặc từ khóa..." class="w-full rounded-full bg-celestial-glass border border-outline-variant/70 pl-11 pr-gutter-md py-2.5 text-on-surface placeholder:text-outline font-body text-body-md focus:border-gold-accent focus:ring-1 focus:ring-gold-accent focus:outline-none transition-colors duration-state-change">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div role="tablist" aria-label="Lọc theo bộ bài" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" role="tab" aria-selected="true" class="library-filter px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Tất cả (78)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="library-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 hover:text-cream-text font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Bộ Ẩn Chính (22)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="library-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 hover:text-cream-text font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Gậy (Wands)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="library-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 hover:text-cream-text font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Cốc (Cups)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="library-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 hover:text-cream-text font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Kiếm (Swords)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="library-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 hover:text-cream-text font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">
+            Tiền (Pentacles)
+          </button>
+        </div>
+      </section>
+
+      <!-- 4-Column Card Grid -->
+      <section aria-label="Danh sách lá bài Tarot" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Card 1: 0. The Fool -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBau77s9gou_HvX5IPPSSPqA6y529ihpU86q9s4LSocMuZh2P8ETeSGqfrPiw1FmLp83eh2Vxwyp_nFR14dahVhplIvfwsTu7hYkh2eDbq7Qd3HE_GgyMasSTTj0gWu6_rxVvkVurn-SqKYcyhy7JAuGQoXAH2hx_6GXgyR4u8vEaEED1NkxenRNBxeRf5QBrjmqq1lr-EWDNTm5sTWk14BFDV43SvkcMs3LK1HttziFTakV9AUdlAt" alt="0. The Fool — Kẻ Khờ" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="6c266f3cd3287aaf===../../images/tarot_the_fool.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">0 • Bộ Ẩn Chính</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">0. The Fool — Kẻ Khờ</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Khởi đầu</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Tự do</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: II. The High Priestess -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGUC9UuMXy8Nsu9rvfYUEgd1bieszjL-mHBmUVXSsfS2QwFwndRN4QO1INwk6Sdim0aRYa39YxzsS7S6AdqlRrNg2ldiw1Ve_e05Fq6LqPo0Vrc__c5qsT9rh27k4fNNN57X9QkWg_hKnO7QanGQLo_e0Y7uBQ8yWSYNtuymZbD4O2K-10yiLNMh_sbIz8K_XJm5TQsfQqp7FYIVGtMRkQGELnJvOSHlU4bNN-Ho0r1bQTONTr_VobbZaeuSmbluMZLns" alt="II. The High Priestess — Nữ Tư Tế" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="4789843467e3bdfd===../../images/tarot_the_high_priestess.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">II • Bộ Ẩn Chính</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">II. The High Priestess — Nữ Tư Tế</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Trực giác</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Tĩnh lặng</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: VI. The Lovers -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtDaelW0QSQgWwkx9bK9CdE9OHUXpKwVehkEIhcY1Jzk9aYiZ_-2Q8smWPvcaY5PW-6AI29fOvLTlK_eL92DROQ2ogODB7_chKks0jUjg1__DYZXO1rtM7LzwwC-Fka4XAcQpmFgtYldqgPN8k46vyhH8z9ZnRi3jt4XMu2ak5Y23q_jE85v0hT-eFQdhz1wFdeGHUkr2jeEjEo3U9J3b71JnpULjXu8zBp6XQdzGU5_q3y1F1C0XnKexI" alt="VI. The Lovers — Tình Nhân" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="83441f5f85a80b74===../../images/tarot_the_lovers.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">VI • Bộ Ẩn Chính</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">VI. The Lovers — Tình Nhân</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Hòa hợp</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Lựa chọn</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: XVII. The Star -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_kQu1naxMlzpSTqngQgqnfWw55L9pfBal315FP5ivtLy5xTCJiKKvBQ5Hgr2_Hzx5uS2uY_B9gPlvDp_cURKLqhcFIviOUMQDzF895UBPMHf2a6MBpEMwHzVtahU3HPZX8BwwKNON4kob_Ts0bWDjL-eQYYUUgyK11iUh5aVR5fcvGy_peQw_xZ5XXYTJurfLnFALkQp_Dhl2Wb0zfwunlIwGGg94XMmqjTA9q_EzMrf74BY59GDw" alt="XVII. The Star — Ngôi Sao" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="26c463e68d407b30===../../images/tarot_the_star.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">XVII • Bộ Ẩn Chính</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">XVII. The Star — Ngôi Sao</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Hy vọng</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Chữa lành</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: XIX. The Sun -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMMnZ-qhe_LnL_d-Sr-iXdvxg82fXGW5JRImuEc-9y4cXCOKBEjASEzyrz42BHQzT4o0l_LTA4hSbzwfsJfUxkCNZecwUbcq1enffdFiQHQcp2XyGkpt2NFPnfVqYIri1BNfdQ3bkOno7wzTAhz-j9K2_BqG22Zzf6YhqiNmFk-sZ-OcitD4wk3uao6DtdLj8PkOT2iyBkkjHflD6ZllKCZVmBwJHVJiJqTOzRJvd-y0wSz85r90xp" alt="XIX. The Sun — Mặt Trời" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="efddee3956681260===../../images/tarot_the_sun.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">XIX • Bộ Ẩn Chính</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">XIX. The Sun — Mặt Trời</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Rạng rỡ</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Thành công</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Ace of Cups -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXGl7EONwEY1qz-A4tZiT6_Qs2Xhu3BCezBJfc6tvi1n-9dDFIlauN1nChWIzSahMC9WRy_KotGpXBlvOo9HT0dxuRHNAauA82S1mfiCqXBBNeEq-OmvEdH6k3Q2K7jhIMS33LVtAon9otwtPfYuJswLcLhFVqJgPf6ialqLbwMoklJ_BsN8h-X0gOF-VtCxGbAiU8soR8oouqfK-7On2p_usNIyF8kCwE32z2_XxUvFLGVJ5TmfvxHumCAw" alt="Ace of Cups — Át Cốc" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="6094889a54f236be===../../images/tarot_ace_of_cups.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">I • Bộ Cốc (Cups)</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">Ace of Cups — Át Cốc</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Cảm xúc mới</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Yêu thương</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7: Queen of Wands -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZB23K4jW1ssdCgux-Ki8ClvcxG-Sl2EPV7YyPJKLKNlfjxIuoag6J4EE5g4wNusY7RnP2NrTy8yRMTQ8wEFOqJb0RbmJfy9q1it4l0J_hNLTn20BRo26Ysovd9MJp2P_A81WkMswJWxUj_JQdpltA1Ofv4kMiQspzlH5kTM8vMIJR6yZsFtKFDpR2snAEpS3MNlhVVxDnMiTxEN-49m0sKV-kxj3dLfBkTc2UDS5BZ0l0nDC3CdW-u71GO5W67w" alt="Queen of Wands — Hoàng Hậu Gậy" class="w-full aspect-[2/3] object-cover" data-stitch-original-src="f1ee62dd0465f42f===../../images/tarot_queen_of_wands.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Q • Bộ Gậy (Wands)</span>
+              <h2 class="font-title text-label-sm text-cream-text" data-design-text-token="label-sm">Queen of Wands — Hoàng Hậu Gậy</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Tự tin</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Sức hút</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8: Card Back / Mystery Preview -->
+        <article class="library-card h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover ease-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCt3ZJcrm-EGuib20TmfXCcYDfRxEZsgXoRpbvSDnadjxNEBNglPO3JD4ys18xcCK3lFzy38U_J4RpLP9q1ELdf3ZNE6-c29n2ZNUcCKXW3iodd8PX5oWdh6Xdnuun_p0hH-ZWBhNH5Ntrzu8GnNBZsmxc6oKz8LmVFmpk6TCOzu1EE1Nbpf5zB8ebdj6Kt0Dx1NrKAqT8EnGrC1ql7EgSKQvT77elXkiNyofbEFy-J9odSXmW_51Kfow" alt="Khám phá thêm 71 lá bài khác" class="w-full aspect-[2/3] object-cover opacity-90" data-stitch-original-src="f26de5c875ff790d===../../images/tarot_card_back.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Bộ Ẩn Phụ • 71 lá tiếp theo</span>
+              <h2 class="font-title text-label-md text-cream-text" data-design-text-token="label-md">Xem toàn bộ 78 lá bài</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Kiếm</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Tiền</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

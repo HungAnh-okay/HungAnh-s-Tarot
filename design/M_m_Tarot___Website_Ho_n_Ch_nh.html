@@ -1,0 +1,915 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mầm Tarot — Website Trải Bài &amp; Thư Viện Tarot</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68f4c240d5f7914a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-void': '#090712',
+        'on-obsidian-void': '#FBF0D8',
+        'celestial-glass': '#141026',
+        'on-celestial-glass': '#E6E0F1',
+        'indigo-card': '#16112E',
+        'on-indigo-card': '#E6E0F1',
+        'gold-accent': '#D4AF37',
+        'on-gold-accent': '#241A00',
+        'nebula-purple': '#6D28D9',
+        'on-nebula-purple': '#F7EDFF',
+        'cream-text': '#FBF0D8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#D3BBFF',
+        'on-secondary': '#3F008D',
+        'secondary-container': '#5D03CA',
+        'on-secondary-container': '#C7AAFF',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090712',
+        'on-background': '#E6E0F1',
+        'surface': '#141026',
+        'surface-container-lowest': '#0F0D18',
+        'surface-container-low': '#1C1A26',
+        'surface-container': '#211E2A',
+        'surface-container-high': '#2B2835',
+        'surface-container-highest': '#363340',
+        'on-surface': '#E6E0F1',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'shadow': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Cinzel"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-obsidian-void text-on-obsidian-void font-body antialiased selection:bg-gold-accent/30 selection:text-cream-text">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-obsidian-void">
+    <!-- Atmospheric Nebula Glows -->
+    <div aria-hidden="true" class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[780px] h-[420px] rounded-full bg-nebula-purple/20 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute bottom-0 right-1/4 w-[480px] h-[320px] rounded-full bg-gold-accent/10 blur-3xl"></div>
+
+    <!-- Global Website Header -->
+    <header class="sticky top-0 z-30 border-b border-gold-accent/15 bg-obsidian-void/85 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <button type="button" data-nav="landing" class="flex items-center gap-gutter-sm text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
+          <span class="flex items-center justify-center w-9 h-9 rounded-full bg-celestial-glass border border-gold-accent/40 text-primary">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dark_mode</span>
+          </span>
+          <span class="font-headline text-title-lg text-cream-text tracking-wide" data-design-text-token="title-lg">Mầm Tarot</span>
+        </button>
+
+        <nav aria-label="Điều hướng chính" class="flex items-center gap-gutter-xl">
+          <ul class="hidden md:flex items-center gap-gutter-xl">
+            <li>
+              <button type="button" data-nav="landing" class="nav-link font-label text-label-lg text-primary border-b border-gold-accent pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Rút bài</button>
+            </li>
+            <li>
+              <button type="button" data-nav="library" class="nav-link font-label text-label-lg text-on-surface-variant hover:text-cream-text pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Thư viện 78 lá</button>
+            </li>
+            <li>
+              <button type="button" data-nav="journal" class="nav-link font-label text-label-lg text-on-surface-variant hover:text-cream-text pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Nhật ký</button>
+            </li>
+          </ul>
+
+          <button id="open-history-btn" data-component-id="button-history" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/35 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">history</span>
+            <span data-design-text-token="label-md">Lịch sử</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN SPA VIEWPORT -->
+    <main class="relative z-10 flex-1 w-full">
+
+      <!-- ========================================================= -->
+      <!-- VIEW 1: LANDING & INTENTION SETUP                         -->
+      <!-- ========================================================= -->
+      <section id="view-landing" class="app-view max-w-5xl mx-auto px-page-margin py-section flex flex-col items-center gap-gutter-xl">
+        <div class="text-center max-w-2xl flex flex-col items-center gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-celestial-glass border border-gold-accent/30 text-primary">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Không gian chiêm nghiệm tĩnh lặng</span>
+          </div>
+          <h1 class="font-display text-display-lg text-cream-text text-balance" data-design-text-token="display-lg">
+            Lắng nghe thông điệp từ vũ trụ
+          </h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl" data-design-text-token="body-lg">
+            Hít thở sâu, giữ tâm trí an yên và gửi gắm điều bạn đang băn khoăn để những lá bài phản chiếu góc nhìn sâu sắc nhất.
+          </p>
+        </div>
+
+        <div class="w-full rounded-xl bg-celestial-glass/90 backdrop-blur-md border border-gold-accent/35 p-gutter-xl shadow-2xl flex flex-col gap-gutter-xl">
+          <!-- Topic Selector -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Chủ đề bạn muốn soi chiếu</span>
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Chọn chủ đề">
+              <button type="button" data-topic="Tình cảm" aria-pressed="true" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md">Tình cảm</span>
+              </button>
+              <button type="button" data-topic="Học tập &amp; Sự nghiệp" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">work</span>
+                <span data-design-text-token="label-md">Học tập &amp; Sự nghiệp</span>
+              </button>
+              <button type="button" data-topic="Phát triển bản thân" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">self_improvement</span>
+                <span data-design-text-token="label-md">Phát triển bản thân</span>
+              </button>
+              <button type="button" data-topic="Thông điệp ngày mới" aria-pressed="false" class="topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">wb_twilight</span>
+                <span data-design-text-token="label-md">Thông điệp ngày mới</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Question Input + Quick Suggestions -->
+          <div class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Câu hỏi hoặc ý định của bạn</span>
+              <input id="intention-input" type="text" placeholder="Nhập điều bạn đang trăn trở..." class="w-full rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/70 px-gutter-md py-3.5 text-on-surface placeholder:text-outline font-body text-body-lg focus:border-gold-accent focus:ring-1 focus:ring-gold-accent focus:outline-none transition-colors duration-state-change">
+            </label>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-label text-label-md text-outline" data-design-text-token="label-md">Gợi ý nhanh:</span>
+              <button type="button" class="suggestion-chip px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md hover:border-gold-accent/60 hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Mối quan hệ này đang đi về đâu?</span>
+              </button>
+              <button type="button" class="suggestion-chip px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md hover:border-gold-accent/60 hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Mình cần thay đổi điều gì để gắn kết hơn?</span>
+              </button>
+              <button type="button" class="suggestion-chip px-gutter-md py-1.5 rounded-full bg-indigo-card text-on-indigo-card border border-outline-variant/50 font-label text-label-md hover:border-gold-accent/60 hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Năng lượng sắp tới của mình là gì?</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Spread Selection (3 columns) -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Chọn kiểu trải bài</span>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+              <button type="button" data-spread="1" data-positions="Thông điệp chính" class="spread-option text-left h-full rounded-md bg-surface-container-low border border-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-all duration-card-hover hover:border-gold-accent/60">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">playing_cards</span>
+                    <span class="spread-badge font-label text-label-sm text-outline" data-design-text-token="label-sm">1 lá</span>
+                  </div>
+                  <h2 class="font-title text-title-md text-cream-text" data-design-text-token="title-md">1 Lá - Thông điệp nhanh</h2>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Lời khuyên súc tích cho câu hỏi ngay lúc này.</p>
+                </div>
+              </button>
+
+              <button type="button" data-spread="3" data-positions="Quá khứ|Hiện tại|Tương lai" aria-pressed="true" class="spread-option text-left h-full rounded-md bg-indigo-card border border-gold-accent p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-lg transition-all duration-card-hover">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">view_carousel</span>
+                    <span class="spread-badge px-2.5 py-0.5 rounded-full bg-gold-accent/20 text-primary font-label text-label-sm" data-design-text-token="label-sm">Đang chọn</span>
+                  </div>
+                  <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">3 Lá - Quá khứ • Hiện tại • Tương lai</h2>
+                  <p class="font-body text-body-md text-on-indigo-card" data-design-text-token="body-md">Nhìn lại cội nguồn, thực tại và hướng chuyển biến phía trước.</p>
+                </div>
+              </button>
+
+              <button type="button" data-spread="3" data-positions="Tình huống|Trở ngại|Lời khuyên" class="spread-option text-left h-full rounded-md bg-surface-container-low border border-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-all duration-card-hover hover:border-gold-accent/60">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">explore</span>
+                    <span class="spread-badge font-label text-label-sm text-outline" data-design-text-token="label-sm">3 lá</span>
+                  </div>
+                  <h2 class="font-title text-title-md text-cream-text" data-design-text-token="title-md">3 Lá - Tình huống • Trở ngại • Lời khuyên</h2>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Gỡ rối nút thắt hiện tại và tìm ra bước đi hài hòa nhất.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Toggle + Start CTA -->
+          <div class="pt-gutter-md border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-gutter-lg">
+            <label class="inline-flex items-center gap-gutter-md cursor-pointer">
+              <button id="reversed-toggle" type="button" role="switch" aria-checked="true" class="relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-gold-accent transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span class="inline-block h-4 w-4 translate-x-6 rounded-full bg-on-gold-accent transition-transform duration-state-change"></span>
+              </button>
+              <span class="font-body text-body-md text-cream-text" data-design-text-token="body-md">Cho phép lá bài ngược (Reversed)</span>
+            </label>
+
+            <button id="start-reading-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg shadow-xl transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_fix_high</span>
+              <span data-design-text-token="label-lg">Bắt đầu trải bài</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VIEW 2: SHUFFLING & INTERACTIVE CARD SELECTION TABLE      -->
+      <!-- ========================================================= -->
+      <section id="view-table" class="app-view hidden max-w-6xl mx-auto px-page-margin py-gutter-xl flex-col items-center gap-gutter-xl">
+        <!-- Context Bar -->
+        <div class="w-full rounded-md bg-celestial-glass/80 border border-gold-accent/25 px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="table-topic-badge" class="px-3 py-1 rounded-full bg-gold-accent/20 text-primary border border-gold-accent/60 font-label text-label-md" data-design-text-token="label-md">Tình cảm</span>
+            <p id="table-question-text" class="font-body text-body-md text-cream-text italic" data-design-text-token="body-md">“Mối quan hệ hiện tại của mình đang đi về đâu?”</p>
+          </div>
+          <button type="button" data-nav="landing" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>
+            <span data-design-text-token="label-md">Đổi câu hỏi</span>
+          </button>
+        </div>
+
+        <!-- 22-Card Fan Arc -->
+        <div class="w-full flex flex-col items-center pt-gutter-md">
+          <div id="tarot-fan" class="relative w-full max-w-5xl h-64 flex items-center justify-center select-none"></div>
+        </div>
+
+        <!-- Instructions & Slots -->
+        <div class="w-full max-w-4xl flex flex-col items-center gap-gutter-lg pb-gutter-md">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <h1 class="font-headline text-headline-md text-cream-text" data-design-text-token="headline-md">
+              Hãy tĩnh tâm và chọn <span id="target-count-label">3</span> lá bài thu hút bạn nhất (Đã chọn <span id="selected-count-label" class="text-primary tabular-nums">0</span>/<span id="target-count-total" class="tabular-nums">3</span>)
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Nhấn trực tiếp vào từng lá bài trên cung tròn để đặt vào vị trí bên dưới.
+            </p>
+          </div>
+
+          <div id="spread-slots" class="grid grid-cols-3 gap-gutter-lg w-full max-w-2xl"></div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+            <button id="reshuffle-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/40 font-label text-label-lg transition-colors duration-state-change hover:border-gold-accent hover:bg-surface-container-low">
+              <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">shuffle</span>
+              <span data-design-text-token="label-lg">Xáo lại bộ bài</span>
+            </button>
+            <button id="reveal-cards-btn" type="button" disabled class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-2.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg opacity-45 cursor-not-allowed transition-all duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              <span data-design-text-token="label-lg">Lật bài &amp; Xem giải nghĩa</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VIEW 3: CARD REVEAL & READING RESULT                      -->
+      <!-- ========================================================= -->
+      <section id="view-result" class="app-view hidden max-w-5xl mx-auto px-page-margin py-gutter-xl flex-col gap-gutter-xl">
+        <div class="text-center flex flex-col items-center gap-gutter-xs">
+          <span id="result-topic-label" class="font-label text-label-md text-primary" data-design-text-token="label-md">Chủ đề: Tình cảm</span>
+          <h1 id="result-question-heading" class="font-headline text-headline-lg text-cream-text" data-design-text-token="headline-lg">
+            “Mối quan hệ hiện tại của mình đang đi về đâu?”
+          </h1>
+        </div>
+
+        <!-- Revealed Cards Row -->
+        <div id="revealed-cards-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg w-full max-w-3xl mx-auto items-start"></div>
+
+        <!-- Main Reading Detail Panel -->
+        <div class="rounded-xl bg-celestial-glass/95 border border-gold-accent/35 p-gutter-xl flex flex-col gap-gutter-lg">
+          <div id="result-tabs" role="tablist" aria-label="Chọn phần giải nghĩa" class="flex flex-wrap items-center gap-gutter-sm border-b border-outline-variant/40 pb-gutter-md"></div>
+          <div id="result-panel-content" class="flex flex-col gap-gutter-lg"></div>
+
+          <!-- Journal Reflection Footer -->
+          <div class="pt-gutter-lg border-t border-outline-variant/40 flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Ghi chú cảm nhận vào Nhật ký</span>
+              <textarea id="journal-note-input" rows="3" placeholder="Viết lại suy nghĩ, cảm xúc hoặc thông điệp đọng lại với bạn sau trải bài này..." class="w-full rounded-DEFAULT bg-surface-container-lowest border border-outline-variant/70 p-gutter-md text-on-surface placeholder:text-outline font-body text-body-md focus:border-gold-accent focus:ring-1 focus:ring-gold-accent focus:outline-none"></textarea>
+            </label>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <span id="save-toast" class="font-label text-label-md text-primary opacity-0 transition-opacity duration-state-change" data-design-text-token="label-md">Đã lưu trải bài vào Nhật ký!</span>
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <button type="button" data-nav="landing" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/40 font-label text-label-lg hover:border-gold-accent transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">refresh</span>
+                  <span data-design-text-token="label-lg">Trải bài mới</span>
+                </button>
+                <button id="save-journal-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-2.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg shadow-lg hover:-translate-y-0.5 transition-transform duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_add</span>
+                  <span data-design-text-token="label-lg">Lưu vào Nhật ký</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VIEW 4: 78-CARD TAROT LIBRARY                             -->
+      <!-- ========================================================= -->
+      <section id="view-library" class="app-view hidden max-w-6xl mx-auto px-page-margin py-gutter-xl flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-cream-text" data-design-text-token="headline-lg">Thư viện 78 Lá Bài Tarot</h1>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Tra cứu biểu tượng, nguyên tố và thông điệp xuôi — ngược của từng lá bài.</p>
+            </div>
+            <div class="w-full md:w-80 relative flex items-center">
+              <span class="material-symbols-outlined absolute left-4 text-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+              <input id="library-search" type="search" placeholder="Tìm tên lá bài hoặc từ khóa..." class="w-full rounded-full bg-celestial-glass border border-outline-variant/70 pl-11 pr-gutter-md py-2.5 text-on-surface placeholder:text-outline font-body text-body-md focus:border-gold-accent focus:ring-1 focus:ring-gold-accent focus:outline-none">
+            </div>
+          </div>
+
+          <div role="tablist" aria-label="Lọc theo bộ bài" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-suit="all" class="lib-filter px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md" data-design-text-token="label-md">Tất cả</button>
+            <button type="button" data-suit="major" class="lib-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 font-label text-label-md" data-design-text-token="label-md">Bộ Ẩn Chính (22)</button>
+            <button type="button" data-suit="wands" class="lib-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 font-label text-label-md" data-design-text-token="label-md">Gậy (Wands)</button>
+            <button type="button" data-suit="cups" class="lib-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 font-label text-label-md" data-design-text-token="label-md">Cốc (Cups)</button>
+          </div>
+        </div>
+
+        <div id="library-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VIEW 5: READING JOURNAL & HISTORY                         -->
+      <!-- ========================================================= -->
+      <section id="view-journal" class="app-view hidden max-w-5xl mx-auto px-page-margin py-gutter-xl flex-col gap-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-cream-text" data-design-text-token="headline-lg">Nhật ký Trải Bài</h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Lưu giữ những lần trò chuyện cùng Tarot và dòng suy ngẫm của riêng bạn.</p>
+          </div>
+          <button type="button" data-nav="landing" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Rút bài mới</span>
+          </button>
+        </div>
+        <div id="journal-list" class="flex flex-col gap-gutter-md"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION DATA & LOGIC (READY FOR 78-CARD EXPANSION)    -->
+  <!-- ========================================================= -->
+  <script data-stitch-original-script="6c266f3cd3287aaf===../../images/tarot_the_fool.jpg|||4789843467e3bdfd===../../images/tarot_the_high_priestess.jpg|||83441f5f85a80b74===../../images/tarot_the_lovers.jpg|||26c463e68d407b30===../../images/tarot_the_star.jpg|||efddee3956681260===../../images/tarot_the_sun.jpg|||6094889a54f236be===../../images/tarot_ace_of_cups.jpg|||f1ee62dd0465f42f===../../images/tarot_queen_of_wands.jpg|||f26de5c875ff790d===../../images/tarot_card_back.jpg|||f26de5c875ff790d===../../images/tarot_card_back.jpg">
+    /**
+     * 1. TAROT DECK DATASET (Sample core cards — extend this array to all 78 cards)
+     */
+    const TAROT_DECK = [
+      {
+        id: 'fool',
+        numeral: '0',
+        name: 'The Fool',
+        viName: 'Kẻ Khờ',
+        suit: 'major',
+        suitLabel: 'Bộ Ẩn Chính',
+        element: 'Khí',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBau77s9gou_HvX5IPPSSPqA6y529ihpU86q9s4LSocMuZh2P8ETeSGqfrPiw1FmLp83eh2Vxwyp_nFR14dahVhplIvfwsTu7hYkh2eDbq7Qd3HE_GgyMasSTTj0gWu6_rxVvkVurn-SqKYcyhy7JAuGQoXAH2hx_6GXgyR4u8vEaEED1NkxenRNBxeRf5QBrjmqq1lr-EWDNTm5sTWk14BFDV43SvkcMs3LK1HttziFTakV9AUdlAt',
+        keywords: ['Khởi đầu', 'Tự do', 'Niềm tin'],
+        uprightMeaning: 'Một chương mới tinh khôi đang mở ra trước mắt. Hãy bước đi với tâm thế cởi mở và tin vào trực giác của bạn.',
+        reversedMeaning: 'Sự do dự hoặc thiếu chuẩn bị khiến bạn chùn bước. Hãy kiểm tra lại nền tảng thực tế trước khi quyết định.',
+        loveMeaning: 'Cơ hội cho một kết nối mới mẻ, nhẹ nhàng và không ràng buộc bởi định kiến cũ.',
+        reflectionPrompt: 'Nếu không sợ vấp ngã, bước đi đầu tiên bạn muốn thực hiện hôm nay là gì?'
+      },
+      {
+        id: 'high_priestess',
+        numeral: 'II',
+        name: 'The High Priestess',
+        viName: 'Nữ Tư Tế',
+        suit: 'major',
+        suitLabel: 'Bộ Ẩn Chính',
+        element: 'Nước',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCGUC9UuMXy8Nsu9rvfYUEgd1bieszjL-mHBmUVXSsfS2QwFwndRN4QO1INwk6Sdim0aRYa39YxzsS7S6AdqlRrNg2ldiw1Ve_e05Fq6LqPo0Vrc__c5qsT9rh27k4fNNN57X9QkWg_hKnO7QanGQLo_e0Y7uBQ8yWSYNtuymZbD4O2K-10yiLNMh_sbIz8K_XJm5TQsfQqp7FYIVGtMRkQGELnJvOSHlU4bNN-Ho0r1bQTONTr_VobbZaeuSmbluMZLns',
+        keywords: ['Trực giác', 'Tĩnh lặng', 'Bí ẩn'],
+        uprightMeaning: 'Câu trả lời bạn tìm kiếm không nằm ở bên ngoài mà ở trong sự tĩnh lặng nội tâm.',
+        reversedMeaning: 'Bạn đang phớt lờ tiếng nói bên trong hoặc để sự ồn ào bên ngoài làm nhiễu loạn cảm nhận.',
+        loveMeaning: 'Cần thêm thời gian quan sát và thấu hiểu những cảm xúc chưa nói thành lời.',
+        reflectionPrompt: 'Điều gì trực giác của bạn đã mách bảo từ lâu nhưng bạn vẫn chưa thừa nhận?'
+      },
+      {
+        id: 'lovers',
+        numeral: 'VI',
+        name: 'The Lovers',
+        viName: 'Tình Nhân',
+        suit: 'major',
+        suitLabel: 'Bộ Ẩn Chính',
+        element: 'Khí',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBtDaelW0QSQgWwkx9bK9CdE9OHUXpKwVehkEIhcY1Jzk9aYiZ_-2Q8smWPvcaY5PW-6AI29fOvLTlK_eL92DROQ2ogODB7_chKks0jUjg1__DYZXO1rtM7LzwwC-Fka4XAcQpmFgtYldqgPN8k46vyhH8z9ZnRi3jt4XMu2ak5Y23q_jE85v0hT-eFQdhz1wFdeGHUkr2jeEjEo3U9J3b71JnpULjXu8zBp6XQdzGU5_q3y1F1C0XnKexI',
+        keywords: ['Hòa hợp', 'Lựa chọn', 'Giá trị'],
+        uprightMeaning: 'Sự đồng điệu sâu sắc và một lựa chọn xuất phát từ trái tim chân thành.',
+        reversedMeaning: 'Sự mất cân bằng giữa lý trí và cảm xúc, hoặc một quyết định chưa thật sự đồng thuận với giá trị cốt lõi.',
+        loveMeaning: 'Khoảng lặng giúp cả hai nhìn lại sự gắn kết và thành thật hơn với mong muốn của bản thân.',
+        reflectionPrompt: 'Nếu không còn nỗi sợ làm phật lòng người khác, điều trái tim mình thực sự muốn lúc này là gì?'
+      },
+      {
+        id: 'star',
+        numeral: 'XVII',
+        name: 'The Star',
+        viName: 'Ngôi Sao',
+        suit: 'major',
+        suitLabel: 'Bộ Ẩn Chính',
+        element: 'Khí',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrA_kQu1naxMlzpSTqngQgqnfWw55L9pfBal315FP5ivtLy5xTCJiKKvBQ5Hgr2_Hzx5uS2uY_B9gPlvDp_cURKLqhcFIviOUMQDzF895UBPMHf2a6MBpEMwHzVtahU3HPZX8BwwKNON4kob_Ts0bWDjL-eQYYUUgyK11iUh5aVR5fcvGy_peQw_xZ5XXYTJurfLnFALkQp_Dhl2Wb0zfwunlIwGGg94XMmqjTA9q_EzMrf74BY59GDw',
+        keywords: ['Hy vọng', 'Chữa lành', 'Bình yên'],
+        uprightMeaning: 'Sau những xáo trộn, nguồn năng lượng dịu dàng đang chữa lành và dẫn lối bạn đến sự bình an.',
+        reversedMeaning: 'Cảm giác hụt hẫng hoặc mất niềm tin tạm thời vào hướng đi hiện tại.',
+        loveMeaning: 'Mối quan hệ được nuôi dưỡng bằng sự chân thành, tin tưởng và bao dung.',
+        reflectionPrompt: 'Điều nhỏ bé nào mang lại cho bạn cảm giác bình yên nhất trong tuần này?'
+      },
+      {
+        id: 'sun',
+        numeral: 'XIX',
+        name: 'The Sun',
+        viName: 'Mặt Trời',
+        suit: 'major',
+        suitLabel: 'Bộ Ẩn Chính',
+        element: 'Lửa',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBMMnZ-qhe_LnL_d-Sr-iXdvxg82fXGW5JRImuEc-9y4cXCOKBEjASEzyrz42BHQzT4o0l_LTA4hSbzwfsJfUxkCNZecwUbcq1enffdFiQHQcp2XyGkpt2NFPnfVqYIri1BNfdQ3bkOno7wzTAhz-j9K2_BqG22Zzf6YhqiNmFk-sZ-OcitD4wk3uao6DtdLj8PkOT2iyBkkjHflD6ZllKCZVmBwJHVJiJqTOzRJvd-y0wSz85r90xp',
+        keywords: ['Rạng rỡ', 'Rõ ràng', 'Thành công'],
+        uprightMeaning: 'Ánh sáng của sự minh bạch, niềm vui và thành quả xứng đáng đang chiếu rọi vào hành trình của bạn.',
+        reversedMeaning: 'Niềm vui bị che mờ bởi sự tự ti hoặc kỳ vọng quá mức vào sự hoàn hảo.',
+        loveMeaning: 'Sự ấm áp, cởi mở và những khoảnh khắc hạnh phúc giản dị bên nhau.',
+        reflectionPrompt: 'Bạn có thể chia sẻ nguồn năng lượng tích cực nào cho chính mình và người xung quanh hôm nay?'
+      },
+      {
+        id: 'ace_cups',
+        numeral: 'I',
+        name: 'Ace of Cups',
+        viName: 'Át Cốc',
+        suit: 'cups',
+        suitLabel: 'Bộ Cốc (Cups)',
+        element: 'Nước',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAXGl7EONwEY1qz-A4tZiT6_Qs2Xhu3BCezBJfc6tvi1n-9dDFIlauN1nChWIzSahMC9WRy_KotGpXBlvOo9HT0dxuRHNAauA82S1mfiCqXBBNeEq-OmvEdH6k3Q2K7jhIMS33LVtAon9otwtPfYuJswLcLhFVqJgPf6ialqLbwMoklJ_BsN8h-X0gOF-VtCxGbAiU8soR8oouqfK-7On2p_usNIyF8kCwE32z2_XxUvFLGVJ5TmfvxHumCAw',
+        keywords: ['Cảm xúc mới', 'Yêu thương', 'Sáng tạo'],
+        uprightMeaning: 'Một dòng chảy cảm xúc dạt dào và tươi mới đang chạm ngõ trái tim bạn.',
+        reversedMeaning: 'Cảm xúc bị dồn nén hoặc e ngại mở lòng vì những tổn thương cũ.',
+        loveMeaning: 'Khởi đầu ngọt ngào hoặc sự hồi sinh cảm xúc yêu thương trong mối quan hệ.',
+        reflectionPrompt: 'Bạn đã sẵn sàng đón nhận tình cảm và sự dịu dàng dành cho mình chưa?'
+      },
+      {
+        id: 'queen_wands',
+        numeral: 'Q',
+        name: 'Queen of Wands',
+        viName: 'Hoàng Hậu Gậy',
+        suit: 'wands',
+        suitLabel: 'Bộ Gậy (Wands)',
+        element: 'Lửa',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDZB23K4jW1ssdCgux-Ki8ClvcxG-Sl2EPV7YyPJKLKNlfjxIuoag6J4EE5g4wNusY7RnP2NrTy8yRMTQ8wEFOqJb0RbmJfy9q1it4l0J_hNLTn20BRo26Ysovd9MJp2P_A81WkMswJWxUj_JQdpltA1Ofv4kMiQspzlH5kTM8vMIJR6yZsFtKFDpR2snAEpS3MNlhVVxDnMiTxEN-49m0sKV-kxj3dLfBkTc2UDS5BZ0l0nDC3CdW-u71GO5W67w',
+        keywords: ['Tự tin', 'Sức hút', 'Độc lập'],
+        uprightMeaning: 'Nguồn năng lượng ấm áp, tự tin và bản lĩnh giúp bạn thu hút những cơ hội tốt đẹp.',
+        reversedMeaning: 'Sự mệt mỏi hoặc nghi ngờ giá trị bản thân khiến ngọn lửa nhiệt huyết tạm lắng xuống.',
+        loveMeaning: 'Sự thu hút tự nhiên khi bạn biết yêu thương và trân trọng chính mình.',
+        reflectionPrompt: 'Điểm mạnh nào của bản thân khiến bạn tự hào nhất khi thể hiện ra ngoài?'
+      }
+    ];
+
+    /**
+     * 2. APPLICATION STATE
+     */
+    const state = {
+      currentView: 'landing',
+      topic: 'Tình cảm',
+      question: 'Mối quan hệ hiện tại của mình đang đi về đâu?',
+      spreadCount: 3,
+      positions: ['Quá khứ', 'Hiện tại', 'Tương lai'],
+      allowReversed: true,
+      shuffledDeck: [],
+      selectedCards: [],
+      activeResultTab: 0,
+      journal: [
+        {
+          id: 'sample-1',
+          date: 'Hôm nay • 21:15',
+          topic: 'Tình cảm',
+          question: 'Mối quan hệ hiện tại của mình đang đi về đâu?',
+          cards: ['XVII. The Star (Xuôi)', 'VI. The Lovers (Ngược)', 'XIX. The Sun (Xuôi)'],
+          note: 'Nhắc mình chậm lại, lắng nghe cảm xúc thật trước khi đưa ra quyết định.'
+        }
+      ]
+    };
+
+    try {
+      const saved = localStorage.getItem('mam_tarot_journal');
+      if (saved) state.journal = JSON.parse(saved);
+    } catch (e) {}
+
+    /**
+     * 3. FISHER-YATES SHUFFLE
+     */
+    function shuffleDeck(deck) {
+      const copy = deck.map((c) => ({ ...c }));
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    /**
+     * 4. VIEW NAVIGATION
+     */
+    function switchView(viewName) {
+      state.currentView = viewName;
+      document.querySelectorAll('.app-view').forEach((el) => {
+        const active = el.id === `view-${viewName}`;
+        el.classList.toggle('hidden', !active);
+        el.classList.toggle('flex', active);
+      });
+      document.querySelectorAll('.nav-link').forEach((btn) => {
+        const isCurrent = btn.dataset.nav === viewName || (viewName === 'table' && btn.dataset.nav === 'landing') || (viewName === 'result' && btn.dataset.nav === 'landing');
+        btn.className = isCurrent
+          ? 'nav-link font-label text-label-lg text-primary border-b border-gold-accent pb-1 transition-colors duration-state-change'
+          : 'nav-link font-label text-label-lg text-on-surface-variant hover:text-cream-text pb-1 transition-colors duration-state-change';
+      });
+      if (viewName === 'library') renderLibrary();
+      if (viewName === 'journal') renderJournal();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('[data-nav]').forEach((btn) => {
+      btn.addEventListener('click', () => switchView(btn.dataset.nav));
+    });
+    document.getElementById('open-history-btn').addEventListener('click', () => switchView('journal'));
+
+    /**
+     * 5. LANDING & INTENTION SETUP HANDLERS
+     */
+    document.querySelectorAll('.topic-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        state.topic = pill.dataset.topic;
+        document.querySelectorAll('.topic-pill').forEach((p) => {
+          const active = p === pill;
+          p.setAttribute('aria-pressed', String(active));
+          p.className = active
+            ? 'topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md transition-colors duration-state-change'
+            : 'topic-pill inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 font-label text-label-md transition-colors duration-state-change hover:border-gold-accent/50 hover:text-cream-text';
+        });
+      });
+    });
+
+    document.querySelectorAll('.suggestion-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const input = document.getElementById('intention-input');
+        input.value = chip.textContent.trim();
+        state.question = input.value;
+      });
+    });
+
+    document.querySelectorAll('.spread-option').forEach((card) => {
+      card.addEventListener('click', () => {
+        state.spreadCount = Number(card.dataset.spread);
+        state.positions = card.dataset.positions.split('|');
+        document.querySelectorAll('.spread-option').forEach((c) => {
+          const active = c === card;
+          c.setAttribute('aria-pressed', String(active));
+          c.className = active
+            ? 'spread-option text-left h-full rounded-md bg-indigo-card border border-gold-accent p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-lg transition-all duration-card-hover'
+            : 'spread-option text-left h-full rounded-md bg-surface-container-low border border-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-all duration-card-hover hover:border-gold-accent/60';
+          const h2 = c.querySelector('h2');
+          if (h2) h2.className = active ? 'font-title text-title-md text-primary' : 'font-title text-title-md text-cream-text';
+        });
+      });
+    });
+
+    const reversedToggle = document.getElementById('reversed-toggle');
+    reversedToggle.addEventListener('click', () => {
+      state.allowReversed = !state.allowReversed;
+      reversedToggle.setAttribute('aria-checked', String(state.allowReversed));
+      reversedToggle.classList.toggle('bg-gold-accent', state.allowReversed);
+      reversedToggle.classList.toggle('bg-surface-container-highest', !state.allowReversed);
+      const thumb = reversedToggle.querySelector('span');
+      thumb.classList.toggle('translate-x-6', state.allowReversed);
+      thumb.classList.toggle('translate-x-1', !state.allowReversed);
+      thumb.classList.toggle('bg-on-gold-accent', state.allowReversed);
+      thumb.classList.toggle('bg-on-surface-variant', !state.allowReversed);
+    });
+
+    document.getElementById('start-reading-btn').addEventListener('click', () => {
+      const inputVal = document.getElementById('intention-input').value.trim();
+      state.question = inputVal || 'Thông điệp vũ trụ muốn gửi gắm cho mình lúc này?';
+      startShufflingTable();
+      switchView('table');
+    });
+
+    /**
+     * 6. SHUFFLING & CARD SELECTION TABLE
+     */
+    function startShufflingTable() {
+      const pool = [...TAROT_DECK, ...TAROT_DECK, ...TAROT_DECK, ...TAROT_DECK].slice(0, 22);
+      state.shuffledDeck = shuffleDeck(pool);
+      state.selectedCards = [];
+      document.getElementById('table-topic-badge').textContent = state.topic;
+      document.getElementById('table-question-text').textContent = `“${state.question}”`;
+      document.getElementById('target-count-label').textContent = state.spreadCount;
+      document.getElementById('target-count-total').textContent = state.spreadCount;
+      renderTableFan();
+      renderSpreadSlots();
+    }
+
+    function renderTableFan() {
+      const fan = document.getElementById('tarot-fan');
+      fan.innerHTML = '';
+      const total = state.shuffledDeck.length;
+      const mid = (total - 1) / 2;
+      state.shuffledDeck.forEach((card, i) => {
+        const offset = i - mid;
+        const angle = offset * 2.4;
+        const translateX = offset * 34;
+        const translateY = Math.pow(Math.abs(offset), 1.65) * 0.95;
+        const alreadyPicked = state.selectedCards.some((s) => s.fanIndex === i);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.disabled = alreadyPicked || state.selectedCards.length >= state.spreadCount;
+        btn.setAttribute('aria-label', `Chọn lá bài ${i + 1}`);
+        btn.className = [
+          'absolute w-28 h-44 rounded-md bg-indigo-card p-1 border transition-all duration-card-hover ease-card-hover',
+          alreadyPicked
+            ? 'opacity-20 border-outline-variant cursor-default'
+            : 'border-gold-accent/45 hover:border-gold-accent hover:z-30 hover:shadow-[0_0_24px_rgba(212,175,55,0.4)] cursor-pointer'
+        ].join(' ');
+        btn.style.transform = `translateX(${translateX}px) translateY(${translateY}px) rotate(${angle}deg)`;
+        btn.style.zIndex = String(i + 1);
+
+        const img = document.createElement('img');
+        img.src = 'https://lh3.googleusercontent.com/aida/ALJJyrCt3ZJcrm-EGuib20TmfXCcYDfRxEZsgXoRpbvSDnadjxNEBNglPO3JD4ys18xcCK3lFzy38U_J4RpLP9q1ELdf3ZNE6-c29n2ZNUcCKXW3iodd8PX5oWdh6Xdnuun_p0hH-ZWBhNH5Ntrzu8GnNBZsmxc6oKz8LmVFmpk6TCOzu1EE1Nbpf5zB8ebdj6Kt0Dx1NrKAqT8EnGrC1ql7EgSKQvT77elXkiNyofbEFy-J9odSXmW_51Kfow';
+        img.alt = 'Mặt sau lá bài';
+        img.className = 'w-full h-full object-cover rounded-sm pointer-events-none';
+        btn.appendChild(img);
+
+        btn.addEventListener('click', () => {
+          if (state.selectedCards.length >= state.spreadCount) return;
+          const isReversed = state.allowReversed ? Math.random() < 0.35 : false;
+          state.selectedCards.push({
+            ...card,
+            fanIndex: i,
+            isReversed,
+            position: state.positions[state.selectedCards.length]
+          });
+          renderTableFan();
+          renderSpreadSlots();
+        });
+        fan.appendChild(btn);
+      });
+    }
+
+    function renderSpreadSlots() {
+      const container = document.getElementById('spread-slots');
+      container.className = state.spreadCount === 1
+        ? 'grid grid-cols-1 gap-gutter-lg w-full max-w-xs justify-items-center'
+        : 'grid grid-cols-3 gap-gutter-lg w-full max-w-2xl';
+      container.innerHTML = '';
+
+      state.positions.forEach((posLabel, idx) => {
+        const picked = state.selectedCards[idx];
+        const wrap = document.createElement('div');
+        wrap.className = 'flex flex-col items-center gap-gutter-sm';
+        wrap.innerHTML = `<span class="font-label text-label-md ${picked ? 'text-primary' : 'text-on-surface-variant'} uppercase tracking-wider">${posLabel}</span>`;
+        if (picked) {
+          wrap.innerHTML += `
+            <div class="w-36 h-52 rounded-md border border-gold-accent bg-indigo-card p-1.5 shadow-[0_0_24px_rgba(212,175,55,0.28)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCt3ZJcrm-EGuib20TmfXCcYDfRxEZsgXoRpbvSDnadjxNEBNglPO3JD4ys18xcCK3lFzy38U_J4RpLP9q1ELdf3ZNE6-c29n2ZNUcCKXW3iodd8PX5oWdh6Xdnuun_p0hH-ZWBhNH5Ntrzu8GnNBZsmxc6oKz8LmVFmpk6TCOzu1EE1Nbpf5zB8ebdj6Kt0Dx1NrKAqT8EnGrC1ql7EgSKQvT77elXkiNyofbEFy-J9odSXmW_51Kfow" alt="Lá bài đã chọn" class="w-full h-full object-cover rounded-sm">
+            </div>`;
+        } else {
+          wrap.innerHTML += `
+            <div class="w-36 h-52 rounded-md border-2 border-dashed border-gold-accent/45 bg-celestial-glass/50 flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-lg text-gold-accent/60" aria-hidden="true">add_circle_outline</span>
+              <span class="font-label text-label-sm">Chờ chọn lá ${idx + 1}</span>
+            </div>`;
+        }
+        container.appendChild(wrap);
+      });
+
+      document.getElementById('selected-count-label').textContent = state.selectedCards.length;
+      const revealBtn = document.getElementById('reveal-cards-btn');
+      const ready = state.selectedCards.length === state.spreadCount;
+      revealBtn.disabled = !ready;
+      revealBtn.className = ready
+        ? 'inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-2.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg shadow-lg hover:-translate-y-0.5 transition-all duration-state-change cursor-pointer'
+        : 'inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-2.5 rounded-full bg-gradient-to-r from-primary to-gold-accent text-on-gold-accent font-label text-label-lg opacity-45 cursor-not-allowed transition-all duration-state-change';
+    }
+
+    document.getElementById('reshuffle-btn').addEventListener('click', startShufflingTable);
+    document.getElementById('reveal-cards-btn').addEventListener('click', () => {
+      state.activeResultTab = 0;
+      renderResultScreen();
+      switchView('result');
+    });
+
+    /**
+     * 7. READING RESULT SCREEN
+     */
+    function renderResultScreen() {
+      document.getElementById('result-topic-label').textContent = `Chủ đề: ${state.topic}`;
+      document.getElementById('result-question-heading').textContent = `“${state.question}”`;
+
+      const grid = document.getElementById('revealed-cards-grid');
+      grid.className = state.spreadCount === 1
+        ? 'grid grid-cols-1 gap-gutter-lg w-full max-w-xs mx-auto items-start'
+        : 'grid grid-cols-1 md:grid-cols-3 gap-gutter-lg w-full max-w-3xl mx-auto items-start';
+      grid.innerHTML = '';
+
+      state.selectedCards.forEach((c, idx) => {
+        const active = idx === state.activeResultTab;
+        const cardEl = document.createElement('button');
+        cardEl.type = 'button';
+        cardEl.className = 'flex flex-col items-center gap-gutter-sm text-center cursor-pointer group';
+        cardEl.innerHTML = `
+          <span class="font-label text-label-md ${active ? 'text-primary' : 'text-on-surface-variant'} tracking-widest uppercase">${c.position}</span>
+          <div class="w-48 rounded-md bg-indigo-card ${active ? 'border-2 border-gold-accent shadow-[0_0_28px_rgba(212,175,55,0.3)]' : 'border border-gold-accent/45'} p-2 transition-transform duration-card-hover group-hover:-translate-y-1">
+            <img src="${c.image}" alt="${c.name}" class="w-full aspect-[2/3] object-cover rounded-sm ${c.isReversed ? 'rotate-180' : ''}">
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span class="font-title text-title-md ${active ? 'text-primary' : 'text-cream-text'}">${c.name} (${c.numeral})</span>
+            <span class="px-2.5 py-0.5 rounded-full ${c.isReversed ? 'bg-secondary-container/50 text-secondary border border-secondary/40' : 'bg-surface-container-low text-on-surface-variant'} font-label text-label-sm">
+              ${c.isReversed ? 'Lá ngược (Reversed)' : 'Lá xuôi (Upright)'}
+            </span>
+          </div>`;
+        cardEl.addEventListener('click', () => {
+          state.activeResultTab = idx;
+          renderResultScreen();
+        });
+        grid.appendChild(cardEl);
+      });
+
+      const tabsEl = document.getElementById('result-tabs');
+      tabsEl.innerHTML = '';
+      state.selectedCards.forEach((c, idx) => {
+        const active = idx === state.activeResultTab;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = active
+          ? 'px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md'
+          : 'px-gutter-md py-2 rounded-full text-on-surface-variant hover:text-cream-text font-label text-label-md';
+        btn.textContent = `${c.position}: ${c.name}${c.isReversed ? ' (Ngược)' : ''}`;
+        btn.addEventListener('click', () => {
+          state.activeResultTab = idx;
+          renderResultScreen();
+        });
+        tabsEl.appendChild(btn);
+      });
+
+      const current = state.selectedCards[state.activeResultTab];
+      const panel = document.getElementById('result-panel-content');
+      panel.innerHTML = `
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-cream-text">${current.numeral}. ${current.name} — ${current.viName} ${current.isReversed ? '(Ngược)' : '(Xuôi)'}</h2>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-secondary-container/40 text-secondary border border-secondary/30 font-label text-label-md">Nguyên tố: ${current.element}</span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/50 font-label text-label-md">Từ khóa: ${current.keywords.join(' • ')}</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="rounded-md bg-surface-container-low/70 border border-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-primary">Ý nghĩa tại vị trí ${current.position}</h3>
+            <p class="font-body text-body-md text-on-surface leading-relaxed">${current.isReversed ? current.reversedMeaning : current.uprightMeaning}</p>
+          </div>
+          <div class="rounded-md bg-surface-container-low/70 border border-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-primary">Góc nhìn ${state.topic}</h3>
+            <p class="font-body text-body-md text-on-surface leading-relaxed">${current.loveMeaning}</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-indigo-card border border-gold-accent/45 p-gutter-lg flex items-start gap-gutter-md">
+          <span class="flex items-center justify-center w-10 h-10 shrink-0 rounded-full bg-gold-accent/20 text-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history_edu</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-cream-text">Câu hỏi tự vấn cho bạn</h3>
+            <p class="font-body text-body-lg text-cream-text/90">“${current.reflectionPrompt}”</p>
+          </div>
+        </div>`;
+    }
+
+    document.getElementById('save-journal-btn').addEventListener('click', () => {
+      const note = document.getElementById('journal-note-input').value.trim();
+      const entry = {
+        id: String(Date.now()),
+        date: 'Vừa xong',
+        topic: state.topic,
+        question: state.question,
+        cards: state.selectedCards.map((c) => `${c.numeral}. ${c.name} (${c.isReversed ? 'Ngược' : 'Xuôi'})`),
+        note: note || 'Chưa có ghi chú cá nhân.'
+      };
+      state.journal.unshift(entry);
+      try {
+        localStorage.setItem('mam_tarot_journal', JSON.stringify(state.journal));
+      } catch (e) {}
+      const toast = document.getElementById('save-toast');
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2500);
+    });
+
+    /**
+     * 8. LIBRARY & JOURNAL RENDERERS
+     */
+    let activeSuitFilter = 'all';
+    function renderLibrary() {
+      const q = (document.getElementById('library-search').value || '').toLowerCase();
+      const grid = document.getElementById('library-grid');
+      const filtered = TAROT_DECK.filter((c) => {
+        const matchSuit = activeSuitFilter === 'all' || c.suit === activeSuitFilter;
+        const matchText = !q || `${c.name} ${c.viName} ${c.keywords.join(' ')}`.toLowerCase().includes(q);
+        return matchSuit && matchText;
+      });
+      grid.innerHTML = filtered.map((c) => `
+        <article class="h-full rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-md flex flex-col gap-gutter-md transition-all duration-card-hover hover:border-gold-accent hover:-translate-y-1">
+          <div class="rounded-sm overflow-hidden bg-indigo-card border border-gold-accent/20">
+            <img src="${c.image}" alt="${c.name}" class="w-full aspect-[2/3] object-cover">
+          </div>
+          <div class="flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider">${c.numeral} • ${c.suitLabel}</span>
+              <h2 class="font-title text-label-sm text-cream-text">${c.numeral}. ${c.name} — ${c.viName}</h2>
+            </div>
+            <div class="flex flex-wrap gap-gutter-xs">
+              ${c.keywords.slice(0, 2).map((k) => `<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-sm">${k}</span>`).join('')}
+            </div>
+          </div>
+        </article>`).join('');
+    }
+
+    document.getElementById('library-search').addEventListener('input', renderLibrary);
+    document.querySelectorAll('.lib-filter').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeSuitFilter = btn.dataset.suit;
+        document.querySelectorAll('.lib-filter').forEach((b) => {
+          const active = b === btn;
+          b.className = active
+            ? 'lib-filter px-gutter-md py-2 rounded-full bg-gold-accent/20 text-primary border border-gold-accent font-label text-label-md'
+            : 'lib-filter px-gutter-md py-2 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant/60 hover:border-gold-accent/50 font-label text-label-md';
+        });
+        renderLibrary();
+      });
+    });
+
+    function renderJournal() {
+      const list = document.getElementById('journal-list');
+      list.innerHTML = state.journal.map((item) => `
+        <article class="rounded-md bg-celestial-glass border border-gold-accent/25 p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="px-3 py-0.5 rounded-full bg-gold-accent/20 text-primary font-label text-label-sm">${item.topic}</span>
+            <span class="font-label text-label-sm text-outline">${item.date}</span>
+          </div>
+          <h2 class="font-title text-title-md text-cream-text">“${item.question}”</h2>
+          <p class="font-label text-label-md text-primary">${item.cards.join('  •  ')}</p>
+          <p class="font-body text-body-md text-on-surface-variant">${item.note}</p>
+        </article>`).join('');
+    }
+  </script>
+
+
+</body></html>

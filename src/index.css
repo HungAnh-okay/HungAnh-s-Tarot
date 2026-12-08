@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-void: #090712;
+  --color-on-obsidian-void: #FBF0D8;
+  --color-celestial-glass: #141026;
+  --color-on-celestial-glass: #E6E0F1;
+  --color-indigo-card: #16112E;
+  --color-on-indigo-card: #E6E0F1;
+  --color-gold-accent: #D4AF37;
+  --color-on-gold-accent: #241A00;
+  --color-nebula-purple: #6D28D9;
+  --color-on-nebula-purple: #F7EDFF;
+  --color-cream-text: #FBF0D8;
+  --color-primary: #F2CA50;
+  --color-on-primary: #3C2F00;
+  --color-primary-container: #D4AF37;
+  --color-on-primary-container: #554300;
+  --color-secondary: #D3BBFF;
+  --color-on-secondary: #3F008D;
+  --color-secondary-container: #5D03CA;
+  --color-on-secondary-container: #C7AAFF;
+  --color-tertiary: #BFCDFF;
+  --color-on-tertiary: #082B72;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-background: #090712;
+  --color-on-background: #E6E0F1;
+  --color-surface: #141026;
+  --color-surface-container-lowest: #0F0D18;
+  --color-surface-container-low: #1C1A26;
+  --color-surface-container: #211E2A;
+  --color-surface-container-high: #2B2835;
+  --color-surface-container-highest: #363340;
+  --color-on-surface: #E6E0F1;
+  --color-on-surface-variant: #D0C5AF;
+  --color-outline: #99907C;
+  --color-outline-variant: #4D4635;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Playfair Display", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@keyframes card-land-ring {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+
+.animate-card-land {
+  animation: card-land-ring 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes mystic-aura-ripple {
+  0% {
+    opacity: 0.68;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+}
+
+.animate-mystic-aura {
+  animation: mystic-aura-ripple 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes mystic-fan-tremor {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-1.5px, 1px, 0);
+  }
+  45% {
+    transform: translate3d(1.5px, -1px, 0);
+  }
+  70% {
+    transform: translate3d(-1px, 0.5px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-mystic-tremor {
+  animation: mystic-fan-tremor 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+

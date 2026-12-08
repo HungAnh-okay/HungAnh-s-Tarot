@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mầm Tarot — Bàn xáo bài &amp; Rút bài</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68f4c240d5f7914a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-void': '#090712',
+        'on-obsidian-void': '#FBF0D8',
+        'celestial-glass': '#141026',
+        'on-celestial-glass': '#E6E0F1',
+        'indigo-card': '#16112E',
+        'on-indigo-card': '#E6E0F1',
+        'gold-accent': '#D4AF37',
+        'on-gold-accent': '#241A00',
+        'nebula-purple': '#6D28D9',
+        'on-nebula-purple': '#F7EDFF',
+        'cream-text': '#FBF0D8',
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#554300',
+        'secondary': '#D3BBFF',
+        'on-secondary': '#3F008D',
+        'secondary-container': '#5D03CA',
+        'on-secondary-container': '#C7AAFF',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#090712',
+        'on-background': '#E6E0F1',
+        'surface': '#141026',
+        'surface-container-lowest': '#0F0D18',
+        'surface-container-low': '#1C1A26',
+        'surface-container': '#211E2A',
+        'surface-container-high': '#2B2835',
+        'surface-container-highest': '#363340',
+        'on-surface': '#E6E0F1',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'shadow': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Cinzel"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-obsidian-void text-on-obsidian-void font-body antialiased selection:bg-gold-accent/30 selection:text-cream-text">
+  <div class="relative min-h-screen flex flex-col overflow-x-hidden bg-obsidian-void">
+    <!-- Ambient Celestial Glow -->
+    <div aria-hidden="true" class="pointer-events-none absolute top-24 left-1/2 -translate-x-1/2 w-[820px] h-[360px] rounded-full bg-nebula-purple/15 blur-3xl"></div>
+
+    <!-- Top Context Bar -->
+    <header class="relative z-20 border-b border-gold-accent/15 bg-obsidian-void/85 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../landing-intention/LandingIntention.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-celestial-glass border border-gold-accent/40 text-primary">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dark_mode</span>
+            </span>
+            <span class="font-headline text-title-md text-cream-text" data-design-text-token="title-md">Mầm Tarot</span>
+          </a>
+
+          <span class="h-5 w-px bg-outline-variant/50 hidden sm:inline-block" aria-hidden="true"></span>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-gold-accent/20 text-primary border border-gold-accent/60 font-label text-label-md">
+              <span data-design-text-token="label-md">Tình cảm</span>
+            </span>
+            <p class="font-body text-body-md text-cream-text italic" data-design-text-token="body-md">
+              “Mối quan hệ hiện tại của mình đang đi về đâu?”
+            </p>
+          </div>
+        </div>
+
+        <a href="../landing-intention/LandingIntention.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>
+          <span data-design-text-token="label-md">Đổi câu hỏi</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Card Table Area -->
+    <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col items-center justify-between gap-gutter-xl">
+      <!-- 22-Card Horizontal Fan Arc -->
+      <section aria-label="Bộ bài Tarot 22 lá úp" class="w-full flex flex-col items-center gap-gutter-lg pt-gutter-md">
+        <div id="tarot-fan" class="relative w-full max-w-5xl h-64 flex items-center justify-center select-none">
+          <!-- 22 overlapping face-down cards rendered cleanly in an arc -->
+        </div>
+      </section>
+
+      <!-- Bottom Spread Slots & Action -->
+      <section aria-label="Vị trí lá bài đã chọn" class="w-full max-w-4xl flex flex-col items-center gap-gutter-lg pb-gutter-md">
+        <div class="text-center flex flex-col items-center gap-gutter-xs">
+          <h1 class="font-headline text-headline-md text-cream-text" data-design-text-token="headline-md">
+            Hãy tĩnh tâm và chọn 3 lá bài thu hút bạn nhất (Đã chọn <span id="selected-count" class="text-primary tabular-nums">1</span>/3)
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Chạm vào một lá bài trên cung tròn để đặt vào vị trí tương ứng bên dưới.
+          </p>
+        </div>
+
+        <!-- 3 Spread Slots -->
+        <div class="grid grid-cols-3 gap-gutter-lg w-full max-w-2xl">
+          <!-- Slot 1: Filled with glowing face-down card -->
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Quá khứ</span>
+            <div class="w-36 h-52 rounded-md border border-gold-accent bg-indigo-card p-1.5 shadow-[0_0_24px_rgba(212,175,55,0.28)] relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCt3ZJcrm-EGuib20TmfXCcYDfRxEZsgXoRpbvSDnadjxNEBNglPO3JD4ys18xcCK3lFzy38U_J4RpLP9q1ELdf3ZNE6-c29n2ZNUcCKXW3iodd8PX5oWdh6Xdnuun_p0hH-ZWBhNH5Ntrzu8GnNBZsmxc6oKz8LmVFmpk6TCOzu1EE1Nbpf5zB8ebdj6Kt0Dx1NrKAqT8EnGrC1ql7EgSKQvT77elXkiNyofbEFy-J9odSXmW_51Kfow" alt="Lá bài úp đã chọn cho vị trí Quá khứ" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="f26de5c875ff790d===../../images/tarot_card_back.jpg">
+            </div>
+          </div>
+
+          <!-- Slot 2: Empty dashed slot -->
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Hiện tại</span>
+            <div class="w-36 h-52 rounded-md border-2 border-dashed border-gold-accent/45 bg-celestial-glass/50 flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-lg text-gold-accent/60" aria-hidden="true">add_circle_outline</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Chờ chọn lá 2</span>
+            </div>
+          </div>
+
+          <!-- Slot 3: Empty dashed slot -->
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Tương lai</span>
+            <div class="w-36 h-52 rounded-md border-2 border-dashed border-gold-accent/45 bg-celestial-glass/50 flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-lg text-gold-accent/60" aria-hidden="true">add_circle_outline</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Chờ chọn lá 3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Action -->
+        <div class="flex items-center gap-gutter-md">
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-celestial-glass text-cream-text border border-gold-accent/40 font-label text-label-lg transition-colors duration-state-change hover:border-gold-accent hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">shuffle</span>
+            <span data-design-text-token="label-lg">Xáo lại bộ bài</span>
+          </button>
+
+          <a href="../reading-result/ReadingResult.html" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">
+            Xem kết quả mẫu →
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="f26de5c875ff790d===../../images/tarot_card_back.jpg">
+    (function renderFan() {
+      const fan = document.getElementById('tarot-fan');
+      if (!fan) return;
+      const total = 22;
+      const mid = (total - 1) / 2;
+      for (let i = 0; i < total; i++) {
+        const offset = i - mid;
+        const angle = offset * 2.4;
+        const translateX = offset * 34;
+        const translateY = Math.pow(Math.abs(offset), 1.65) * 0.95;
+        const isHighlighted = i === 12;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('aria-label', `Chọn lá bài số ${i + 1}`);
+        btn.className = [
+          'absolute w-28 h-44 rounded-md bg-indigo-card p-1 border transition-transform duration-card-hover ease-card-hover cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary',
+          isHighlighted
+            ? 'border-gold-accent shadow-[0_0_28px_rgba(212,175,55,0.45)] z-20'
+            : 'border-gold-accent/40 hover:border-gold-accent hover:z-30 hover:shadow-[0_0_24px_rgba(212,175,55,0.38)]'
+        ].join(' ');
+        const hoverLift = isHighlighted ? -18 : 0;
+        btn.style.transform = `translateX(${translateX}px) translateY(${translateY + hoverLift}px) rotate(${angle}deg)`;
+        btn.style.zIndex = isHighlighted ? '25' : String(i + 1);
+
+        const img = document.createElement('img');
+        img.src = 'https://lh3.googleusercontent.com/aida/ALJJyrCt3ZJcrm-EGuib20TmfXCcYDfRxEZsgXoRpbvSDnadjxNEBNglPO3JD4ys18xcCK3lFzy38U_J4RpLP9q1ELdf3ZNE6-c29n2ZNUcCKXW3iodd8PX5oWdh6Xdnuun_p0hH-ZWBhNH5Ntrzu8GnNBZsmxc6oKz8LmVFmpk6TCOzu1EE1Nbpf5zB8ebdj6Kt0Dx1NrKAqT8EnGrC1ql7EgSKQvT77elXkiNyofbEFy-J9odSXmW_51Kfow';
+        img.alt = 'Mặt sau lá bài Tarot';
+        img.className = 'w-full h-full object-cover rounded-sm pointer-events-none';
+        btn.appendChild(img);
+        fan.appendChild(btn);
+      }
+    })();
+  </script>
+
+
+</body></html>
